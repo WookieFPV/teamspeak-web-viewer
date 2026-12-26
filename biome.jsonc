@@ -16,12 +16,9 @@
     "enabled": true,
     "rules": {
       "nursery": {
-        "useSortedClasses": {
+        "useTailwindSortedClasses": {
           "level": "warn",
-          "fix": "safe",
-          "options": {
-            "functions": ["clsx", "cva", "cn"]
-          }
+          "fix": "safe"
         }
       },
       "a11y": { "noSvgWithoutTitle": "off" },
@@ -30,5 +27,8 @@
       },
       "preset": "recommended"
     }
-  }
+  },
+  "tailwind": { "mergeFunctions": ["clsx", "cn"], "variantFunctions": ["cva"] },
+  "markdown": { "formatter": { "enabled": false } },
+  "yaml": { "formatter": { "enabled": false } }
 }

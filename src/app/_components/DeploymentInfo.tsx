@@ -89,7 +89,7 @@ export const DeploymentInfo = () => {
   }
 
   return (
-    <div className="fixed right-3 bottom-3 z-50 w-64 rounded-lg bg-[#1e2125] px-3 py-2 text-[#c9c9c9] text-xs shadow-lg">
+    <div className="fixed right-3 bottom-3 z-50 w-64 rounded-lg bg-[#1e2125] px-3 py-2 text-xs text-[#c9c9c9] shadow-lg">
       <div className="mb-1 flex items-center justify-between">
         <span className="font-medium text-white">Deployment</span>
         <button
